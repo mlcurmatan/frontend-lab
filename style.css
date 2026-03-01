@@ -1,0 +1,10 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+button {
+  padding: 10px;
+}
+#section2{
+    background-color: rgb(172, 172, 172);/* This is a single-line comment */
+}
